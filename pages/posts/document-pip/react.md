@@ -49,7 +49,7 @@ pipWindow.document.body.appendChild(element);
 
 PIP 창에 독립적인 React 앱을 렌더링할 수 있습니다.
 
-다음과 같은 모습이 될 것 같습니다.
+다음은 PIP 창에 독립적인 React 앱을 렌더링하는 예제입니다.
 
 ```javascript
 export const useDocumentPIP = (
@@ -77,9 +77,7 @@ export const useDocumentPIP = (
 };
 ```
 
-이 방법으로도 어떤 컴포넌트에서는 충분할 것 같습니다.
-
-하지만 외부 상태에 영향을 받는 컴포넌트라면 다음 방법을 사용하는 것이 나을 것 같습니다.
+독립적으로 동작하는 컴포넌트는 이 방식으로 구현할 수 있습니다. 외부 상태에 영향을 받는 컴포넌트에는 다음의 Portal 방식을 권장합니다.
 
 ## PIP로 Portal 하기
 
