@@ -10,6 +10,10 @@ hero:
   name: ""
 
 features:
+  - title: LangChain, LangGraph, LangSmith
+    details: 이름이 비슷한 세 가지가 각각 무엇이고 어떻게 다른지 신입 개발자 눈높이로 정리합니다.
+    link: "/posts/langchain"
+
   - title: Modern Web Guidance
     details: AI 코딩 에이전트에 최신 웹 모범 사례를 주입하는 Modern Web Guidance를 소개합니다.
     link: "/posts/modern-web-guidance"
