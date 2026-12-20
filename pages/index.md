@@ -1,11 +1,11 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 title: BitPage
-description: 프론트엔드와 웹 기술, 실무 경험을 정리한 강빛찬의 개발 블로그입니다.
+description: 풀스택 개발과 AI 전환 경험을 기록하는 강빛찬의 개발 블로그입니다.
 head:
   - - meta
     - name: keywords
-      content: 프론트엔드, Vue, React, JavaScript, CSS, VitePress, 개발 블로그
+      content: 풀스택 개발, AI 전환, AX, 프론트엔드, Vue, React, JavaScript, CSS, VitePress, 개발 블로그
 layout: home
 
 hero:
@@ -29,9 +29,9 @@ hero:
 
 <div style="font-size:1.2rem; color:var(--vp-c-text-2); margin-bottom:64px">
   <p>안녕하세요. 개발자 강빛찬입니다.</p>
-  <p>컴퓨터공학 전공으로 학사 학위를 취득했으며, 6년의 경력을 보유하고 있습니다.</p>
+  <p>컴퓨터공학 전공으로 학사 학위를 취득했으며, 7년의 경력을 보유하고 있습니다.</p>
   <p>프론트엔드 개발과 네이티브 앱 개발, Node 백엔드 개발 경험이 있습니다.</p>
-  <p>지금은 프론트엔드 개발에 집중하고 있습니다.</p>
+  <p>지금은 풀스택 개발과 AI 전환을 함께 담당하고 있습니다.</p>
   <br>
   <p><a href="/kangbit/" style="font-size:1.2rem; text-decoration: none;">더보기 ⮕</a></p>
 </div>
