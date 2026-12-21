@@ -1,25 +1,21 @@
 ---
 title: StarRocks
-description: StarRocks의 테이블 구조와 분산 JOIN 방식을 살펴보고, 실행 계획을 통해 BI 쿼리의 처리 과정을 확인합니다.
+description: StarRocks의 테이블 구조와 분산 JOIN 방식을 살펴보고, 실행 계획을 통해 쿼리 처리 과정을 확인합니다.
 outline: 2
 head:
   - - meta
     - name: keywords
-      content: StarRocks, BI, OLAP, MPP, JOIN, EXPLAIN, Materialized View
+      content: StarRocks, OLAP, MPP, JOIN, EXPLAIN, Materialized View
 comment: true
 ---
 
 # StarRocks
 
-BI에 사용할 분석용 DB로 StarRocks를 선택했습니다.
-
-보고서에서 조회 기간을 바꾸면 같은 SQL에서 날짜 조건만 달라집니다. 그런데 하루 치 데이터를 조회할 때와 한 달 치 데이터를 조회할 때 StarRocks가 두 테이블을 조인하는 방식까지 달라질 수 있습니다.
+StarRocks는 데이터를 컬럼 단위로 저장하고 하나의 쿼리를 여러 노드에서 나눠 처리하는 오픈 소스 분석용 DB입니다.
 
 ## StarRocks의 구조
 
-StarRocks는 데이터를 컬럼 단위로 저장하고 하나의 쿼리를 여러 노드에서 나눠 처리하는 오픈 소스 분석용 DB입니다.
-
-BI 도구에서 SQL을 요청하면 프런트엔드(FE)가 테이블 구조와 통계를 확인하고 실행 계획을 세웁니다. 실제 데이터를 읽고 조인과 집계를 수행하는 노드는 데이터를 어디에 저장하느냐에 따라 달라집니다.
+SQL을 실행하면 프런트엔드(FE)가 테이블 구조와 통계를 확인하고 실행 계획을 세웁니다. 실제 데이터를 읽고 조인과 집계를 수행하는 노드는 데이터를 어디에 저장하느냐에 따라 달라집니다.
 
 | 구분 | Shared-nothing | Shared-data |
 | --- | --- | --- |
