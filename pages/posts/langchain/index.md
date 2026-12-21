@@ -1,6 +1,6 @@
 ---
 title: LangChain, LangGraph, LangSmith
-description: 이름이 비슷한 LangChain, LangGraph, LangSmith가 각각 무엇이고 어떻게 다른지 신입 개발자 눈높이로 정리합니다.
+description: LangChain, LangGraph, LangSmith의 역할과 차이를 비교합니다.
 outline: 2
 head:
   - - meta
