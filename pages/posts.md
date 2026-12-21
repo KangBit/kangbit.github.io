@@ -12,11 +12,11 @@ hero:
 features:
   - title: StarRocks
     details: 테이블 설계부터 분산 JOIN과 집계까지, StarRocks가 BI 쿼리를 처리하는 과정을 살펴봅니다.
-    link: "/posts/starrocks"
+    link: "/posts/starrocks/"
 
   - title: StarRocks vs ClickHouse
     details: BI 도구에서 필터를 바꾸거나 과거 데이터를 수정할 때 두 DB가 집계 결과를 어떻게 처리하는지 비교합니다.
-    link: "/posts/starrocks-vs-clickhouse"
+    link: "/posts/starrocks-vs-clickhouse/"
 
   - title: LangChain, LangGraph, LangSmith
     details: 이름이 비슷한 세 가지가 각각 무엇이고 어떻게 다른지 신입 개발자 눈높이로 정리합니다.
@@ -32,7 +32,7 @@ features:
 
   - title: 프론트 개발자의 안드로이드 컨퍼런스 후기
     details: 친한 네이티브 개발자를 꼬셔서 안드로이드 컨퍼런스에 다녀왔습니다.
-    link: "/posts/conference-kmp"
+    link: "/posts/conference-kmp/"
 
   - title: 가속합성으로 인한 화면 깜빡임 해결
     details: 가속합성으로 인한 화면 깜빡임 현상을 해결한 경험을 공유합니다.
