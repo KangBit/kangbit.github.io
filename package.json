@@ -1,13 +1,13 @@
 {
-  "packageManager": "pnpm@12.27.0",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
     "dev": "vitepress dev",
     "build": "vitepress build",
     "preview": "vitepress preview"
   },
   "devDependencies": {
-    "sass": "^1.108.2",
-    "vitepress": "1.6.4"
+    "sass": "^2.3.0",
+    "vitepress": "2.0.0-alpha.21"
   },
   "dependencies": {
     "dayjs": "^1.11.23"
